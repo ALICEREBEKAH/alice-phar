@@ -109,6 +109,16 @@
       "manufacturer": "hdskjnosd",
       "lowStockThreshold": 20,
       "id": 11
+    },
+    {
+      "name": "cyclopam",
+      "category": "Pain Relief",
+      "price": 300,
+      "stock": 10,
+      "expiryDate": "2027-12-12",
+      "manufacturer": "dsc company",
+      "lowStockThreshold": 20,
+      "id": 12
     }
   ]
 }
