@@ -1,0 +1,114 @@
+{
+  "medicines": [
+    {
+      "id": 1,
+      "name": "Paracetamol",
+      "category": "Pain Relief",
+      "price": 5.99,
+      "stock": 150,
+      "expiryDate": "2025-12-31",
+      "manufacturer": "PharmaCorp",
+      "lowStockThreshold": 20
+    },
+    {
+      "id": 2,
+      "name": "Ibuprofen",
+      "category": "Pain Relief",
+      "price": 7.49,
+      "stock": 85,
+      "expiryDate": "2025-11-30",
+      "manufacturer": "MediHealth",
+      "lowStockThreshold": 30
+    },
+    {
+      "id": 3,
+      "name": "Amoxicillin",
+      "category": "Antibiotics",
+      "price": 12.99,
+      "stock": 45,
+      "expiryDate": "2025-08-15",
+      "manufacturer": "BioMed Solutions",
+      "lowStockThreshold": 25
+    },
+    {
+      "id": 4,
+      "name": "Vitamin C",
+      "category": "Vitamins",
+      "price": 3.49,
+      "stock": 200,
+      "expiryDate": "2026-06-30",
+      "manufacturer": "NutraLife",
+      "lowStockThreshold": 50
+    },
+    {
+      "id": 5,
+      "name": "Cough Syrup",
+      "category": "Cold & Flu",
+      "price": 8.99,
+      "stock": 12,
+      "expiryDate": "2025-09-20",
+      "manufacturer": "ColdCare",
+      "lowStockThreshold": 20
+    },
+    {
+      "id": 6,
+      "name": "Antacid",
+      "category": "Digestive",
+      "price": 4.99,
+      "stock": 120,
+      "expiryDate": "2026-01-15",
+      "manufacturer": "DigestEase",
+      "lowStockThreshold": 40
+    },
+    {
+      "id": 7,
+      "name": "Antihistamine",
+      "category": "Allergy",
+      "price": 6.49,
+      "stock": 75,
+      "expiryDate": "2025-07-10",
+      "manufacturer": "AllergyRelief",
+      "lowStockThreshold": 20
+    },
+    {
+      "id": 8,
+      "name": "Lisinopril",
+      "category": "Blood Pressure",
+      "price": 15.99,
+      "stock": 60,
+      "expiryDate": "2025-10-30",
+      "manufacturer": "HeartCare Plus",
+      "lowStockThreshold": 30
+    },
+    {
+      "id": 9,
+      "name": "Metformin",
+      "category": "Diabetes",
+      "price": 11.99,
+      "stock": 95,
+      "expiryDate": "2026-02-28",
+      "manufacturer": "DiabetiCare",
+      "lowStockThreshold": 40
+    },
+    {
+      "id": 10,
+      "name": "Aspirin",
+      "category": "Heart Care",
+      "price": 4.49,
+      "stock": 180,
+      "expiryDate": "2025-12-15",
+      "manufacturer": "CardioProtect",
+      "lowStockThreshold": 50
+    },
+    {
+      "name": "hi",
+      "category": "Pain Relief",
+      "price": 200,
+      "stock": 0,
+      "expiryDate": "2026-03-12",
+      "manufacturer": "hdskjnosd",
+      "lowStockThreshold": 20,
+      "id": 11
+    }
+  ]
+}
