@@ -1,5 +1,5 @@
 // API Service for handling all HTTP requests
-const API_BASE_URL = 'http://localhost:5000';
+const API_BASE_URL = import.meta.env.DEV ? 'http://localhost:5000' : '/api';
 
 // Fetch all medicines
 export const fetchMedicines = async () => {
