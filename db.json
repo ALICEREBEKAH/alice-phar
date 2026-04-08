@@ -114,7 +114,7 @@
       "name": "cyclopam",
       "category": "Pain Relief",
       "price": 300,
-      "stock": 10,
+      "stock": 8,
       "expiryDate": "2027-12-12",
       "manufacturer": "dsc company",
       "lowStockThreshold": 20,
